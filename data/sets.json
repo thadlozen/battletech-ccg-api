@@ -1,0 +1,49 @@
+{
+ "sets": [
+  {
+   "name": "Arsenal",
+   "count": 108,
+   "slug": "arsenal"
+  },
+  {
+   "name": "Commander's Edition",
+   "count": 343,
+   "slug": "commanders-edition"
+  },
+  {
+   "name": "Counterstrike",
+   "count": 99,
+   "slug": "counterstrike"
+  },
+  {
+   "name": "Crusade",
+   "count": 108,
+   "slug": "crusade"
+  },
+  {
+   "name": "Limited",
+   "count": 283,
+   "slug": "limited"
+  },
+  {
+   "name": "Mechwarrior",
+   "count": 108,
+   "slug": "mechwarrior"
+  },
+  {
+   "name": "Mercenaries",
+   "count": 101,
+   "slug": "mercenaries"
+  },
+  {
+   "name": "Promo",
+   "count": 1,
+   "slug": "promo"
+  },
+  {
+   "name": "Unlimited",
+   "count": 283,
+   "slug": "unlimited"
+  }
+ ]
+}

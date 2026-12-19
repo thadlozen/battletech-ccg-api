@@ -1,0 +1,23 @@
+{
+ "set": "Promo",
+ "count": 1,
+ "cards": [
+  {
+   "name": "Double Overtime",
+   "set": "Promo",
+   "rarity": "Promo",
+   "type": null,
+   "speed": null,
+   "unique": null,
+   "cost": null,
+   "asset": null,
+   "base": null,
+   "house_clan": null,
+   "armor": null,
+   "structure": null,
+   "attack": null,
+   "valuation_usd": 500.0,
+   "slug": "promo-double-overtime"
+  }
+ ]
+}
